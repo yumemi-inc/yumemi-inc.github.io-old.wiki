@@ -6,5 +6,5 @@ Welcome to the yumemi-inc.github.io wiki!
 
 ```
 <br>
-<iframe src="http://staffblog.yumemi.jp/qiita_yumemi.html" frameborder="0" height="600" width="650" marginheight="0" marginwidth="0" scrolling="yes" allowtransparency="true"></iframe>
+<iframe src="http://staffblog.yumemi.jp/qiita_yumemi.html" frameborder="0" height="500" width="800" marginheight="0" marginwidth="0" scrolling="yes" allowtransparency="true"></iframe>
 ```
